@@ -42,6 +42,18 @@ const CANCIONES = [
         { t: "Tuta[D]ina tuturu[G]maina", b: 4 },
         { t: "Tutaina tuturu[C]ma, turuma,", b: 4 },
         { t: "[D]Tutaina tuturu[G]maina.", b: 4 }
+      ] },
+      { n: "Estrofa", lineas: [
+        { t: "[G]Vamos todos a cantar", b: 4 },
+        { t: "[G]Con amor y alegría", b: 4 },
+        { t: "[C]Porque acaba [D7]de llegar", b: 4 },
+        { t: "De los cielos el Me[G]sías", b: 4 }
+      ] },
+      { n: "Coro", lineas: [
+        { t: "[G]Tutaina tuturu[C]ma,", b: 4 },
+        { t: "Tuta[D]ina tuturu[G]maina", b: 4 },
+        { t: "Tutaina tuturu[C]ma, turuma,", b: 4 },
+        { t: "[D]Tutaina tuturu[G]maina.", b: 4 }
       ] }
     ]
   },
