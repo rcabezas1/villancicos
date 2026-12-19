@@ -52,7 +52,7 @@ const CANCIONES = [
         { t: "[Am]La Virgen se está pei[E]nando", b: 4 },
         { t: "[E7]Entre corti[Am]na y cortina", b: 4 },
         { t: "[Am]Sus cabellos son de o[E]ro", b: 4 },
-        { t: "[Am]Y el peine de plata [E]fina", b: 4 }
+        { t: "[E7]Y el peine de plata fi[Am]na", b: 4 }
       ] },
       CORO_PECES(),
       { n: "Estrofa", lineas: [
