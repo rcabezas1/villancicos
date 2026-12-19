@@ -33,4 +33,23 @@ main{max-width:60rem;margin:0 auto;padding:1rem}
 .controles{position:fixed;left:0;right:0;bottom:0;z-index:6;display:flex;flex-wrap:wrap;gap:.5rem .8rem;justify-content:center;align-items:center;padding:.6rem .8rem;background:rgba(8,32,29,.96);border-top:2px solid var(--oro)}
 .grupo{display:inline-flex;align-items:center;gap:.35rem;font-size:.95rem}
 .grupo b{min-width:2.4rem;text-align:center;color:var(--oro)}
-@media (min-width:1600px){:root{--tam-base:clamp(2.4rem,2.6vw,4rem)}main{max-width:90rem}.boton{font-size:1.5rem}.grupo{font-size:1.4rem}#titulo{font-size:2rem}}
+/* Modo TV: se activa solo (pantalla ancha o navegador de TV). ?tv=1 lo fuerza, ?tv=0 lo desactiva. */
+html.tv{font-size:clamp(20px,1.25vw,52px)}
+html.tv body{height:100vh;overflow:hidden;display:flex;flex-direction:column;padding-bottom:0}
+html.tv .barra{flex:none}
+html.tv main{flex:1;min-height:0;max-width:none;width:100%;margin:0;padding:1rem 3vw}
+html.tv .portada h1{font-size:4rem}
+html.tv .lista{max-width:60rem;margin:0 auto}
+html.tv .lista a,html.tv .lista .pend{font-size:1.7rem;padding:1.1rem 1.6rem}
+html.tv .enlace{font-size:1.3rem}
+html.tv body.en-cancion main{font-size:var(--tvm,40px);column-count:2;column-gap:4vw;column-fill:auto;overflow:hidden;padding:.4em 2.5vw}
+html.tv .linea{font-size:1em;margin:.08em 0;padding:.08em .3em}
+html.tv .sec{margin:.15em 0 .4em}
+html.tv .linea{break-inside:avoid}
+html.tv .etiqueta{font-size:.4em;margin-bottom:.2em;break-after:avoid}
+html.tv .ac{font-size:.55em;min-height:1.2em;line-height:1.2}
+html.tv .conteo{font-size:30vh}
+html.tv .controles{position:static;flex:none;padding:.5rem}
+html.tv .controles>*:not(#play){display:none}
+html.tv .controles .boton{font-size:1.5rem;padding:.5rem 2.2rem}
+html.tv body.sin-acordes .linea:not(.sin-ac) .ac{display:block}
