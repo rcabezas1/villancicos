@@ -1,5 +1,5 @@
-/* Modo TV: letra a dos columnas lo más grande posible (sin scroll), solo el botón de empezar
-   y navegación con el control remoto (flechas, OK, Atrás, teclas de reproducción). */
+/* Modo TV: letra con acordes a dos columnas lo más grande posible (sin scroll), solo el control de tono
+   y navegación con el control remoto (flechas, OK, Atrás). */
 (function () {
   const raiz = document.documentElement;
   const vista = document.getElementById("vista");
@@ -48,15 +48,10 @@
     if (!raiz.classList.contains("tv")) return;
     const k = e.key, c = e.keyCode;
     const enCancion = document.body.classList.contains("en-cancion");
-    const play = document.getElementById("play");
     if (k === "ArrowDown" || k === "ArrowRight") { e.preventDefault(); mover(1); }
     else if (k === "ArrowUp" || k === "ArrowLeft") { e.preventDefault(); mover(-1); }
     else if (k === "Escape" || k === "Backspace" || c === 10009 || c === 461) {
       if (enCancion) { e.preventDefault(); location.hash = "#/"; }
-    } else if (enCancion && (k === "MediaPlayPause" || k === "MediaPlay" || k === "MediaPause" || c === 415 || c === 19 || c === 10252)) {
-      e.preventDefault(); play.click();
-    } else if (enCancion && k === "Enter" && document.activeElement === document.body) {
-      e.preventDefault(); play.click();
     }
   }
 
