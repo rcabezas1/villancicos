@@ -137,21 +137,6 @@ const CANCIONES = [
         { t: "Duérmete Niño chiquito que tu Madre velará;", b: 6 },
         { t: "cierra pronto tus ojitos porque la entristecerás.", b: 6 }
       ] },
-      ESTRIBILLO_ANTON(),
-      { n: "Estrofa 3", lineas: [
-        { t: "Ya dormido en el regazo de María el Salvador,", b: 6 },
-        { t: "va soñando dulcemente, música y cantos de amor.", b: 6 }
-      ] },
-      ESTRIBILLO_ANTON(),
-      { n: "Estrofa 4", lineas: [
-        { t: "Dios como un niño chiquito apareció en Belén;", b: 6 },
-        { t: "se hizo tan pequeñito: «Dios con nosotros» ¡Es Él!", b: 6 }
-      ] },
-      ESTRIBILLO_ANTON(),
-      { n: "Estrofa 5", lineas: [
-        { t: "Madre, tu niño chiquito hemos venido a adorar;", b: 6 },
-        { t: "de todos es hermanito, el mundo viene a salvar.", b: 6 }
-      ] },
       ESTRIBILLO_ANTON()
     ]
   }
