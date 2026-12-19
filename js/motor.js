@@ -81,19 +81,25 @@ function abrirCancion(c) {
   $("atras").hidden = false; $("titulo").textContent = c.titulo; document.title = c.titulo + " · Villancicos";
   vista.innerHTML = ""; controles.hidden = false;
   document.body.classList.add("en-cancion");
-  let t = 0;
+  let t = 0; const secs = [];
   c.secciones.forEach(s => {
     const sec = document.createElement("section"); sec.className = "sec";
     const et = document.createElement("div"); et.className = "etiqueta"; et.textContent = s.n; sec.appendChild(et);
+    const its = [];
     s.lineas.forEach(l => {
       const L = crearLinea(l.t, l.bis); const idx = lineas.length;
       L.el.addEventListener("click", () => saltar(idx));
       sec.appendChild(L.el); lineas.push(L);
       const reps = l.bis ? 2 : 1;
-      for (let r = 0; r < reps; r++) { items.push({ l: idx, ini: t, dur: l.b }); t += l.b; }
+      for (let r = 0; r < reps; r++) its.push({ l: idx, dur: l.b });
     });
     vista.appendChild(sec);
-    t += s.pausa == null ? 2 : s.pausa;
+    secs.push({ its, pausa: s.pausa == null ? 2 : s.pausa });
+  });
+  /* "orden" (opcional): secuencia de secciones que se cantan; permite repetir una sección (p. ej. el coro) sin mostrarla varias veces. */
+  (c.orden || secs.map((_, k) => k)).forEach(k => {
+    secs[k].its.forEach(it => { items.push({ l: it.l, ini: t, dur: it.dur }); t += it.dur; });
+    t += secs[k].pausa;
   });
   fin = t;
   bpm = Number(leer("bpm_" + c.id)) || c.bpm; trans = 0;
