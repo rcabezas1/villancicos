@@ -50,6 +50,9 @@ html.tv .etiqueta{font-size:.4em;margin-bottom:.2em;break-after:avoid}
 html.tv .ac{font-size:.55em;min-height:1.2em;line-height:1.2}
 html.tv .conteo{font-size:30vh}
 html.tv .controles{position:static;flex:none;padding:.5rem}
-html.tv .controles>*:not(#play){display:none}
+html.tv .controles>:not(#play):not(#g-tempo){display:none}
+html.tv .controles{gap:.5rem 2rem}
 html.tv .controles .boton{font-size:1.5rem;padding:.5rem 2.2rem}
+html.tv .grupo{font-size:1.5rem;gap:.8rem}
+html.tv .grupo .boton{padding:.5rem 1.3rem}
 html.tv body.sin-acordes .linea:not(.sin-ac) .ac{display:block}
