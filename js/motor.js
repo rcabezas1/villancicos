@@ -25,6 +25,7 @@ function mostrarLista() {
   cancion = null;
   $("atras").hidden = true; $("titulo").textContent = "Villancicos";
   controles.hidden = true; document.title = "Villancicos";
+  document.body.classList.remove("en-cancion");
   vista.innerHTML = '<div class="portada"><h1>Villancicos</h1><p>Letra con acordes y karaoke</p></div><ul class="lista" id="lista"></ul>' +
     '<a class="enlace" href="https://rcabezas1.github.io/novena-aguinaldos/">&#8592; Novena de Aguinaldos</a>';
   const ul = $("lista");
@@ -79,6 +80,7 @@ function abrirCancion(c) {
   cancion = c; lineas = []; items = [];
   $("atras").hidden = false; $("titulo").textContent = c.titulo; document.title = c.titulo + " · Villancicos";
   vista.innerHTML = ""; controles.hidden = false;
+  document.body.classList.add("en-cancion");
   let t = 0;
   c.secciones.forEach(s => {
     const sec = document.createElement("section"); sec.className = "sec";
@@ -122,7 +124,7 @@ function actualizar() {
     actual = cur;
     if (cur >= 0) {
       lineas[cur].el.classList.add("actual");
-      if (sonando) lineas[cur].el.scrollIntoView({ block: "center", behavior: "smooth" });
+      if (sonando && !document.documentElement.classList.contains("tv")) lineas[cur].el.scrollIntoView({ block: "center", behavior: "smooth" });
     }
   }
   const cont = Math.ceil(-pos);
