@@ -78,7 +78,7 @@ const CANCIONES = [
       ESTRIBILLO_ANTON(),
       { n: "Estrofa 1", lineas: [
         { t: "[D]Duérmete [G]Niño chi[A7]qui[D]to [A7]que la noche viene [D]ya;", b: 6 },
-        { t: "cierra pron[G]to tus o[A7]ji[D]tos [A7]que el viento te arrullará.", b: 6 }
+        { t: "cierra pron[G]to tus [A7]oji[D]tos [A7]que el viento te arrullará.", b: 6 }
       ] },
       ESTRIBILLO_ANTON(),
       { n: "Estrofa 2", lineas: [
