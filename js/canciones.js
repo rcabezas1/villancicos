@@ -9,6 +9,12 @@ const CORO_PECES = () => ({ n: "Coro", lineas: [
   { t: "[E]Los peces en el río por ver a Dios na[Am]cer", b: 5 }
 ] });
 
+/* Estribillo de "Antón Tiruliru Liru" (cada línea se canta dos veces). */
+const ESTRIBILLO_ANTON = () => ({ n: "Estribillo", lineas: [
+  { t: "Y An[D]tón tiruliruliru y An[A7]tón tiruliru[D]lá", b: 6, bis: true },
+  { t: "¡Je[G]sús al pe[D]sebre [A7]vamos a ado[D]rar!", b: 5, bis: true }
+] });
+
 const CANCIONES = [
   {
     id: "tutaina", titulo: "Tutaina", tono: "G", bpm: 110, compas: 4,
@@ -66,5 +72,35 @@ const CANCIONES = [
     ]
   },
   { id: "mi-burrito-sabanero", titulo: "Mi burrito sabanero", pendiente: true },
-  { id: "anton-tiruliruli", titulo: "Antón tiruliruli", pendiente: true }
+  {
+    id: "anton-tiruliru-liru", titulo: "Antón Tiruliru Liru", tono: "D", bpm: 90, compas: 4,
+    secciones: [
+      ESTRIBILLO_ANTON(),
+      { n: "Estrofa 1", lineas: [
+        { t: "[D]Duérmete [G]Niño chi[A7]qui[D]to [A7]que la noche viene [D]ya;", b: 6 },
+        { t: "cierra pron[G]to tus o[A7]ji[D]tos [A7]que el viento te arrullará.", b: 6 }
+      ] },
+      ESTRIBILLO_ANTON(),
+      { n: "Estrofa 2", lineas: [
+        { t: "Duérmete Niño chiquito que tu Madre velará;", b: 6 },
+        { t: "cierra pronto tus ojitos porque la entristecerás.", b: 6 }
+      ] },
+      ESTRIBILLO_ANTON(),
+      { n: "Estrofa 3", lineas: [
+        { t: "Ya dormido en el regazo de María el Salvador,", b: 6 },
+        { t: "va soñando dulcemente, música y cantos de amor.", b: 6 }
+      ] },
+      ESTRIBILLO_ANTON(),
+      { n: "Estrofa 4", lineas: [
+        { t: "Dios como un niño chiquito apareció en Belén;", b: 6 },
+        { t: "se hizo tan pequeñito: «Dios con nosotros» ¡Es Él!", b: 6 }
+      ] },
+      ESTRIBILLO_ANTON(),
+      { n: "Estrofa 5", lineas: [
+        { t: "Madre, tu niño chiquito hemos venido a adorar;", b: 6 },
+        { t: "de todos es hermanito, el mundo viene a salvar.", b: 6 }
+      ] },
+      ESTRIBILLO_ANTON()
+    ]
+  }
 ];
