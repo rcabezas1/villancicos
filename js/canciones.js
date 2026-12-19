@@ -3,10 +3,10 @@
    Para añadir una canción, copia un bloque y rellénalo. pendiente:true la muestra como "Próximamente". */
 /* Coro de "Los peces en el río" (se repite tras cada estrofa). */
 const CORO_PECES = () => ({ n: "Coro", lineas: [
-  { t: "[Am]Pero mira cómo beben los peces en el [E7]río", b: 6 },
-  { t: "[E]Pero mira cómo beben por ver al Dios naci[Am]do", b: 6 },
-  { t: "[Am]Beben y beben y vuelven a be[E7]ber", b: 5 },
-  { t: "[E]Los peces en el río por ver a Dios na[Am]cer", b: 5 }
+  { t: "[Am]Pero mira cómo beben los peces en el [E]río", b: 6 },
+  { t: "[E7]Pero mira cómo beben por ver al Dios naci[Am]do", b: 6 },
+  { t: "[Am]Beben y beben y vuelven a be[E]ber", b: 5 },
+  { t: "[E7]Los peces en el río por ver a Dios na[Am]cer", b: 5 }
 ] });
 
 /* Estribillo de "Antón Tiruliru Liru" (cada línea se canta dos veces). */
@@ -49,24 +49,24 @@ const CANCIONES = [
     id: "los-peces-en-el-rio", titulo: "Los peces en el río", tono: "Am", bpm: 100, compas: 4,
     secciones: [
       { n: "Estrofa", lineas: [
-        { t: "[Am]La Virgen se está pei[E7]nando", b: 4 },
-        { t: "[E]Entre corti[Am]na y cortina", b: 4 },
-        { t: "[Am]Sus cabellos son de o[E7]ro", b: 4 },
-        { t: "[Am]Y el peine de plata [E7]fina", b: 4 }
+        { t: "[Am]La Virgen se está pei[E]nando", b: 4 },
+        { t: "[E7]Entre corti[Am]na y cortina", b: 4 },
+        { t: "[Am]Sus cabellos son de o[E]ro", b: 4 },
+        { t: "[Am]Y el peine de plata [E]fina", b: 4 }
       ] },
       CORO_PECES(),
       { n: "Estrofa", lineas: [
-        { t: "[Am]La Virgen lava paña[E7]les", b: 4 },
-        { t: "[E]Y los tiende en el ro[Am]mero", b: 4 },
-        { t: "[Am]Los angelitos cantan[E7]do", b: 4 },
-        { t: "[E]Y el romero floreci[Am]do", b: 4 }
+        { t: "[Am]La Virgen lava paña[E]les", b: 4 },
+        { t: "[E7]Y los tiende en el ro[Am]mero", b: 4 },
+        { t: "[Am]Los angelitos cantan[E]do", b: 4 },
+        { t: "[E7]Y el romero floreci[Am]do", b: 4 }
       ] },
       CORO_PECES(),
       { n: "Estrofa", lineas: [
-        { t: "[Am]La Virgen se está lavan[E7]do", b: 4 },
-        { t: "[E]Con un poco de ja[Am]bón", b: 4 },
-        { t: "[Am]Se le picaron las ma[E7]nos", b: 4 },
-        { t: "[E]Manos de mi cora[Am]zón", b: 4 }
+        { t: "[Am]La Virgen se está lavan[E]do", b: 4 },
+        { t: "[E7]Con un poco de ja[Am]bón", b: 4 },
+        { t: "[Am]Se le picaron las ma[E]nos", b: 4 },
+        { t: "[E7]Manos de mi cora[Am]zón", b: 4 }
       ] },
       CORO_PECES()
     ]
