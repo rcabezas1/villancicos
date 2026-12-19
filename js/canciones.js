@@ -21,7 +21,13 @@ const CANCIONES = [
         { t: "[G]Tres reyes vienen también", b: 4 },
         { t: "Con incienso mirra y oro", b: 4 },
         { t: "A ofren[C]dar a Dios su bien", b: 4 },
-        { t: "[D]Con el más grande [G]tesoro", b: 4, bis: true }
+        { t: "[D]Con el más grande [G]tesoro", b: 4 }
+      ] },
+      { n: "Coro", lineas: [
+        { t: "[G]Tutaina tuturu[C]ma,", b: 4 },
+        { t: "Tuta[D]ina tuturu[G]maina", b: 4 },
+        { t: "Tutaina tuturu[C]ma, turuma,", b: 4 },
+        { t: "[D]Tutaina tuturu[G]maina.", b: 4 }
       ] }
     ]
   },
