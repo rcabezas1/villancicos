@@ -102,47 +102,5 @@ const CANCIONES = [
       ] },
       ESTRIBILLO_ANTON()
     ]
-  },
-  {
-    id: "campana-sobre-campana", titulo: "Campana sobre campana", tono: "G", bpm: 100, compas: 4,
-    /* El coro se muestra una vez (sección 6) y se canta tras cada estrofa; al final se repiten las estrofas 2 y 3. */
-    orden: [0, 5, 1, 5, 2, 5, 3, 5, 4, 5, 1, 5, 2, 5],
-    secciones: [
-      { n: "Estrofa 1", lineas: [
-        { t: "[G]Campana sobre cam[D]pana", b: 4 },
-        { t: "Y sobre campana u[G]na", b: 4 },
-        { t: "[G]Asómate a la venta[D]na", b: 4 },
-        { t: "Verás el niño en la cu[G]na", b: 4 }
-      ] },
-      { n: "Estrofa 2", lineas: [
-        { t: "[G]Recogido tu rebaño", b: 4 },
-        { t: "[D]¿A dón[A7]de [D]vas, pastor[G]cito?", b: 4 },
-        { t: "[G]Voy a llevar al portal", b: 4 },
-        { t: "[D]Reque[A7]són, [D]manteca y [G]vino", b: 4 }
-      ] },
-      { n: "Estrofa 3", lineas: [
-        { t: "[G]Campana sobre cam[D]pana", b: 4 },
-        { t: "Y sobre campana [G]dos", b: 4 },
-        { t: "[G]Asómate a la venta[D]na", b: 4 },
-        { t: "Porque está naciendo [G]Dios", b: 4 }
-      ] },
-      { n: "Estrofa 4", lineas: [
-        { t: "[G]Caminando a medianoche", b: 4 },
-        { t: "[D]¿Dónde [A7]va [D]mira el pas[G]tor?", b: 4 },
-        { t: "[G]de llevarme iría a cuidarte", b: 4 },
-        { t: "[D]Como [A7]Dios [D]mi corazón[G]", b: 4 }
-      ] },
-      { n: "Estrofa 5", lineas: [
-        { t: "[G]Campana sobre cam[D]pana", b: 4 },
-        { t: "Y sobre campana u[G]na", b: 4 },
-        { t: "[G]Asómate a la venta[D]na", b: 4 },
-        { t: "Verás el niño en la cu[G]na", b: 4 }
-      ] },
-      { n: "Coro", lineas: [
-        { t: "[G]Belén, cam[C]panas de Be[G]lén", b: 4 },
-        { t: "[C]Que los ángeles to[G]can", b: 4 },
-        { t: "[D]¿Qué nuevas me tra[G]éis?", b: 4 }
-      ] }
-    ]
   }
 ];
