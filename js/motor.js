@@ -33,6 +33,7 @@ function mostrarLista() {
     const el = li.firstChild;
     el.querySelector("span").textContent = c.titulo;
     if (c.pendiente) el.querySelector("small").textContent = "Próximamente";
+    else if (c.enlace) { el.href = c.enlace; el.target = "_blank"; el.rel = "noopener"; el.querySelector("small").textContent = "Ver en LaCuerda \u2197"; }
     else el.href = "#/" + c.id;
     ul.appendChild(li);
   });
@@ -115,7 +116,7 @@ $("mas").onclick = () => cambiarTam(0.1);
 /* ---------- Rutas ---------- */
 function ruta() {
   const id = decodeURIComponent((location.hash || "").replace(/^#\/?/, ""));
-  const c = CANCIONES.find(x => x.id === id && !x.pendiente);
+  const c = CANCIONES.find(x => x.id === id && !x.pendiente && !x.enlace);
   if (c) abrirCancion(c); else mostrarLista();
 }
 window.addEventListener("hashchange", ruta);
