@@ -38,6 +38,7 @@ html.tv .barra{flex:none}
 html.tv main{flex:1;min-height:0;max-width:none;width:100%;margin:0;padding:1rem 3vw}
 html.tv .portada h1{font-size:4rem}
 html.tv .lista{max-width:60rem;margin:0 auto}
+html.tv body:not(.en-cancion) main{overflow-y:auto;padding-bottom:2rem}
 html.tv .lista a,html.tv .lista .pend{font-size:1.7rem;padding:1.1rem 1.6rem}
 html.tv .enlace{font-size:1.3rem}
 html.tv body.en-cancion main{font-size:var(--tvm,40px);column-count:2;column-gap:4vw;column-fill:auto;overflow:hidden;padding:.4em 2.5vw}
