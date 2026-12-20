@@ -105,5 +105,34 @@ const CANCIONES = [
       ] },
       ESTRIBILLO_ANTON()
     ]
+  },
+  {
+    id: "noche-de-paz", titulo: "Noche de paz", tono: "A", bpm: 60, compas: 3,
+    secciones: [
+      { n: "Estrofa", lineas: [
+        { t: "[A]Noche de paz, noche de amor", b: 4 },
+        { t: "[E]Todo duerme [A]en derred[A7]or", b: 4 },
+        { t: "[D]Entre los astros [A]que esparcen [A7]su luz", b: 4 },
+        { t: "[D]Bella anunciando [A]al niño Jesús", b: 4 },
+        { t: "[E]Brilla la estrella [A]de paz", b: 4 },
+        { t: "[A]Brilla la [E]estrella [A]de amor", b: 4 }
+      ] },
+      { n: "Estrofa", lineas: [
+        { t: "[A]Noche de paz, noche de amor", b: 4 },
+        { t: "[E]Ved, que [A]bello resplandor", b: 4 },
+        { t: "[D]Luz en el rostro [A]del niño [A7]Jesus", b: 4 },
+        { t: "[D]En el pesebre [A]del mundo la luz", b: 4 },
+        { t: "[E]Astro de eterno [A]fulgor,", b: 4 },
+        { t: "[A]astro de [E]eterno [A]fulgor", b: 4 }
+      ] },
+      { n: "Estrofa", lineas: [
+        { t: "[A]Noche de paz, noche de amor", b: 4 },
+        { t: "[E]Oye humilde [A]el fiel [A7]pastor", b: 4 },
+        { t: "[D]Coros celestes [A]que aclaman salud", b: 4 },
+        { t: "[D]Gracias y glorias en [A]gran plenitud", b: 4 },
+        { t: "[E]Por nuestro [A]buen redentor", b: 4 },
+        { t: "[A]Por nuestro [E]buen [A]redentor", b: 4 }
+      ] }
+    ]
   }
 ];
