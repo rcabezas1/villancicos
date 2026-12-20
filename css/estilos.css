@@ -46,6 +46,7 @@ html.tv .sec{margin:.15em 0 .4em}
 html.tv .linea{break-inside:avoid}
 html.tv .etiqueta{font-size:.4em;margin-bottom:.2em;break-after:avoid}
 html.tv .ac{font-size:.55em;min-height:1.2em;line-height:1.2}
+html.tv body.en-cancion main[data-cols="3"]{column-count:3;column-gap:3vw}
 html.tv .controles{position:static;flex:none;padding:.5rem}
 html.tv .controles>:not(#g-tono){display:none}
 html.tv .controles{gap:.5rem 2rem}
