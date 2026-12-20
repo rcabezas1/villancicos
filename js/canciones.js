@@ -17,7 +17,7 @@ const ESTRIBILLO_ANTON = () => ({ n: "Estribillo", lineas: [
 
 const CANCIONES = [
   {
-    id: "tutaina", titulo: "Tutaina", tono: "D", bpm: 95, compas: 4,
+    id: "tutaina", titulo: "Tutaina", columnas: 3, tono: "D", bpm: 95, compas: 4,
     secciones: [
       { n: "Estrofa", lineas: [
         { t: "[D]Los pastores de Belén", b: 4 },
