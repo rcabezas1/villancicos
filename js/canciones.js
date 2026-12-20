@@ -11,8 +11,8 @@ const CORO_PECES = () => ({ n: "Coro", lineas: [
 
 /* Estribillo de "Antón Tiruliru Liru" (cada línea se canta dos veces). */
 const ESTRIBILLO_ANTON = () => ({ n: "Estribillo", lineas: [
-  { t: "Y An[D]tón tiruliruliru y An[A7]tón tiruliru[D]lá", b: 6, bis: true },
-  { t: "¡Je[G]sús al pe[D]sebre [A7]vamos a ado[D]rar!", b: 5, bis: true }
+  { t: "Y An[A]tón tiruliruliru y [E]Antón tiruliru[A]lá", b: 6, bis: true },
+  { t: "¡[D]Jesús al pe[A]sebre va[E]mos a ado[A]rar!", b: 5, bis: true }
 ] });
 
 const CANCIONES = [
@@ -125,17 +125,17 @@ const CANCIONES = [
     ]
   },
   {
-    id: "anton-tiruliru-liru", titulo: "Antón Tiruliru Liru", tono: "D", bpm: 90, compas: 4,
+    id: "anton-tiruliru-liru", titulo: "Antón Tiruliru Liru", tono: "A", bpm: 90, compas: 4,
     secciones: [
       ESTRIBILLO_ANTON(),
       { n: "Estrofa 1", lineas: [
-        { t: "[D]Duérmete [G]Niño chi[A7]qui[D]to [A7]que la noche viene [D]ya;", b: 6 },
-        { t: "cierra pron[G]to tus [A7]oji[D]tos [A7]que el viento te arrullará.", b: 6 }
+        { t: "[A]Duérmete [D]Niño chiqui[A]to [E]que la noche viene [A]ya;", b: 6 },
+        { t: "[A]cierra pronto [D]tus ojito[A]s [E]que el viento te arrulla[A]rá.", b: 6 }
       ] },
       ESTRIBILLO_ANTON(),
       { n: "Estrofa 2", lineas: [
-        { t: "Duérmete Niño chiquito que tu Madre velará;", b: 6 },
-        { t: "cierra pronto tus ojitos porque la entristecerás.", b: 6 }
+        { t: "[A]Duérmete [D]Niño chiqui[A]to [E]que tu Madre vela[A]rá;", b: 6 },
+        { t: "[A]cierra pronto [D]tus ojito[A]s [E]porque la entristece[A]rás.", b: 6 }
       ] },
       ESTRIBILLO_ANTON()
     ]
