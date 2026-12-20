@@ -27,6 +27,7 @@ main{max-width:60rem;margin:0 auto;padding:1rem}
 .sin-acordes .ac,.linea.sin-ac .ac{display:none}
 .c{white-space:pre}
 .bis{font-size:.6em;color:var(--turq);margin-left:.4em}
+.controles[hidden]{display:none!important}
 .controles{position:fixed;left:0;right:0;bottom:0;z-index:6;display:flex;flex-wrap:wrap;gap:.5rem .8rem;justify-content:center;align-items:center;padding:.6rem .8rem;background:rgba(8,32,29,.96);border-top:2px solid var(--oro)}
 .grupo{display:inline-flex;align-items:center;gap:.35rem;font-size:.95rem}
 .grupo b{min-width:2.4rem;text-align:center;color:var(--oro)}
