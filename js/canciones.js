@@ -84,6 +84,9 @@ const CANCIONES = [
     ]
   },
   {
+    id: "mi-burrito-sabanero", titulo: "Mi burrito sabanero", enlace: "https://acordes.lacuerda.net/villancicos/burrito_sabanero.shtml"
+  },
+  {
     id: "anton-tiruliru-liru", titulo: "Antón Tiruliru Liru", tono: "A", bpm: 90, compas: 4,
     secciones: [
       ESTRIBILLO_ANTON(),
