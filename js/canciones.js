@@ -84,47 +84,6 @@ const CANCIONES = [
     ]
   },
   {
-    id: "pollito-parrillero", titulo: "Pollito parrillero", tono: "G", bpm: 100, compas: 4,
-    secciones: [
-      { n: "Estrofa", lineas: [
-        { t: "[G]Un pollito parrillero", b: 4 },
-        { t: "Se escapó de la cocina", b: 4 },
-        { t: "[C]Con su bufanda de lana", b: 4 },
-        { t: "[D7]Rumbo al portal se enca[G]mina", b: 4 }
-      ] },
-      { n: "Coro", lineas: [
-        { t: "[G]Pío, pío, pío, pío", b: 4 },
-        { t: "Vamos todos al portal", b: 4 },
-        { t: "[C]Pío, pío, pío, pío", b: 4 },
-        { t: "[D7]Que llegó la Navi[G]dad", b: 4 }
-      ] },
-      { n: "Estrofa", lineas: [
-        { t: "[G]Lleva un moño de colores", b: 4 },
-        { t: "Y un tomate en la mochila", b: 4 },
-        { t: "[C]Para el niño que ha nacido", b: 4 },
-        { t: "[D7]Y su madre que lo arru[G]lla", b: 4 }
-      ] },
-      { n: "Coro", lineas: [
-        { t: "[G]Pío, pío, pío, pío", b: 4 },
-        { t: "Vamos todos al portal", b: 4 },
-        { t: "[C]Pío, pío, pío, pío", b: 4 },
-        { t: "[D7]Que llegó la Navi[G]dad", b: 4 }
-      ] },
-      { n: "Estrofa", lineas: [
-        { t: "[G]Los pastores lo invitaron", b: 4 },
-        { t: "A cantar junto a la lumbre", b: 4 },
-        { t: "[C]Y entre risas y villancicos", b: 4 },
-        { t: "[D7]Bailó la noche en[G]tera", b: 4 }
-      ] },
-      { n: "Coro", lineas: [
-        { t: "[G]Pío, pío, pío, pío", b: 4 },
-        { t: "Vamos todos al portal", b: 4 },
-        { t: "[C]Pío, pío, pío, pío", b: 4 },
-        { t: "[D7]Que llegó la Navi[G]dad", b: 4 }
-      ] }
-    ]
-  },
-  {
     id: "anton-tiruliru-liru", titulo: "Antón Tiruliru Liru", tono: "A", bpm: 90, compas: 4,
     secciones: [
       ESTRIBILLO_ANTON(),
