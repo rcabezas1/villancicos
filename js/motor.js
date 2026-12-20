@@ -78,7 +78,10 @@ function abrirCancion(c) {
   cancion = c; lineas = [];
   $("atras").hidden = false; $("titulo").textContent = c.titulo; document.title = c.titulo + " · Villancicos";
   vista.innerHTML = ""; controles.hidden = false;
-  if (c.columnas) vista.setAttribute("data-cols", c.columnas); else vista.removeAttribute("data-cols");
+  /* Canciones largas (18 lineas o mas) en 3 columnas en la TV; las cortas en 2. */
+  const total = c.secciones.reduce((a, s) => a + s.lineas.length, 0);
+  const cols = c.columnas || (total >= 18 ? 3 : 0);
+  if (cols) vista.setAttribute("data-cols", cols); else vista.removeAttribute("data-cols");
   document.body.classList.add("en-cancion");
   c.secciones.forEach(s => {
     const sec = document.createElement("section"); sec.className = "sec";
