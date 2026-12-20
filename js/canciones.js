@@ -17,43 +17,43 @@ const ESTRIBILLO_ANTON = () => ({ n: "Estribillo", lineas: [
 
 const CANCIONES = [
   {
-    id: "tutaina", titulo: "Tutaina", tono: "G", bpm: 95, compas: 4,
+    id: "tutaina", titulo: "Tutaina", tono: "D", bpm: 95, compas: 4,
     secciones: [
       { n: "Estrofa", lineas: [
-        { t: "[G]Los pastores de Belén", b: 4 },
+        { t: "[D]Los pastores de Belén", b: 4 },
         { t: "Vienen a adorar al niño", b: 4 },
-        { t: "[C]La virgen y san José", b: 4 },
-        { t: "[D]Lo reciben con [G]cariño.", b: 4 }
+        { t: "La [G]virgen y san [Em]José", b: 4 },
+        { t: "Lo [A]reciben con cari[D]ño.", b: 4 }
       ] },
       { n: "Coro", lineas: [
-        { t: "[G]Tutaina tuturu[C]ma,", b: 4 },
-        { t: "Tuta[D]ina tuturu[G]maina", b: 4 },
-        { t: "Tutaina tuturu[C]ma, turuma,", b: 4 },
-        { t: "[D]Tutaina tuturu[G]maina.", b: 4 }
+        { t: "[D]Tutaina tuturu[G]ma,", b: 4 },
+        { t: "Tuta[A]ina tuturu[D]maina", b: 4 },
+        { t: "Tutaina tuturu[G]ma, turuma,", b: 4 },
+        { t: "[A]Tutaina tuturu[D]maina.", b: 4 }
       ] },
       { n: "Estrofa", lineas: [
-        { t: "[G]Tres reyes vienen también", b: 4 },
+        { t: "[D]Tres reyes vienen también", b: 4 },
         { t: "Con incienso mirra y oro", b: 4 },
-        { t: "A ofren[C]dar a Dios su bien", b: 4 },
-        { t: "[D]Con el más grande [G]tesoro", b: 4 }
+        { t: "A [G]ofrendar a Dios su [Em]bien", b: 4 },
+        { t: "Con [A]el más grande te[D]soro", b: 4 }
       ] },
       { n: "Coro", lineas: [
-        { t: "[G]Tutaina tuturu[C]ma,", b: 4 },
-        { t: "Tuta[D]ina tuturu[G]maina", b: 4 },
-        { t: "Tutaina tuturu[C]ma, turuma,", b: 4 },
-        { t: "[D]Tutaina tuturu[G]maina.", b: 4 }
+        { t: "[D]Tutaina tuturu[G]ma,", b: 4 },
+        { t: "Tuta[A]ina tuturu[D]maina", b: 4 },
+        { t: "Tutaina tuturu[G]ma, turuma,", b: 4 },
+        { t: "[A]Tutaina tuturu[D]maina.", b: 4 }
       ] },
       { n: "Estrofa", lineas: [
-        { t: "[G]Vamos todos a cantar", b: 4 },
-        { t: "[G]Con amor y alegría", b: 4 },
-        { t: "[C]Porque acaba [D7]de llegar", b: 4 },
-        { t: "De los cielos el Me[G]sías", b: 4 }
+        { t: "[D]Vamos todos a cantar", b: 4 },
+        { t: "[D]Con amor y alegría", b: 4 },
+        { t: "Por[G]que acaba de lle[Em]gar", b: 4 },
+        { t: "De [A]los cielos el Me[D]sías", b: 4 }
       ] },
       { n: "Coro", lineas: [
-        { t: "[G]Tutaina tuturu[C]ma,", b: 4 },
-        { t: "Tuta[D]ina tuturu[G]maina", b: 4 },
-        { t: "Tutaina tuturu[C]ma, turuma,", b: 4 },
-        { t: "[D]Tutaina tuturu[G]maina.", b: 4 }
+        { t: "[D]Tutaina tuturu[G]ma,", b: 4 },
+        { t: "Tuta[A]ina tuturu[D]maina", b: 4 },
+        { t: "Tutaina tuturu[G]ma, turuma,", b: 4 },
+        { t: "[A]Tutaina tuturu[D]maina.", b: 4 }
       ] }
     ]
   },
