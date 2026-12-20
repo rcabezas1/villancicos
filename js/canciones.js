@@ -128,6 +128,47 @@ const CANCIONES = [
     ]
   },
   {
+    id: "villancico-del-programador", titulo: "Villancico del programador", tono: "G", bpm: 100, compas: 4,
+    secciones: [
+      { n: "Estrofa", lineas: [
+        { t: "[G]Ya se acabó el último sprint", b: 4 },
+        { t: "Y el tablero está en verde", b: 4 },
+        { t: "[C]Ni una alerta suena hoy", b: 4 },
+        { t: "[D7]Que la paz nos lle[G]gue", b: 4 }
+      ] },
+      { n: "Coro", lineas: [
+        { t: "[G]Deploy, deploy, deploy, deploy", b: 4 },
+        { t: "Que ha llegado la Navidad", b: 4 },
+        { t: "[C]Commit, commit, push y merge", b: 4 },
+        { t: "[D7]Y a brindar en fami[G]lia", b: 4 }
+      ] },
+      { n: "Estrofa", lineas: [
+        { t: "[G]Los testers traen incienso y paz", b: 4 },
+        { t: "Los devs traen el café", b: 4 },
+        { t: "[C]Y el código heredado hoy", b: 4 },
+        { t: "[D7]Descansa sin rei[G]nar", b: 4 }
+      ] },
+      { n: "Coro", lineas: [
+        { t: "[G]Deploy, deploy, deploy, deploy", b: 4 },
+        { t: "Que ha llegado la Navidad", b: 4 },
+        { t: "[C]Commit, commit, push y merge", b: 4 },
+        { t: "[D7]Y a brindar en fami[G]lia", b: 4 }
+      ] },
+      { n: "Estrofa", lineas: [
+        { t: "[G]Un año nuevo va a llegar", b: 4 },
+        { t: "Sin deuda técnica ya", b: 4 },
+        { t: "[C]Con tests que pasan a la primera", b: 4 },
+        { t: "[D7]Y docs al día por fi[G]n", b: 4 }
+      ] },
+      { n: "Coro", lineas: [
+        { t: "[G]Deploy, deploy, deploy, deploy", b: 4 },
+        { t: "Que ha llegado la Navidad", b: 4 },
+        { t: "[C]Commit, commit, push y merge", b: 4 },
+        { t: "[D7]Y a brindar en fami[G]lia", b: 4 }
+      ] }
+    ]
+  },
+  {
     id: "anton-tiruliru-liru", titulo: "Antón Tiruliru Liru", tono: "A", bpm: 90, compas: 4,
     secciones: [
       ESTRIBILLO_ANTON(),
