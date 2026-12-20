@@ -88,13 +88,17 @@ const CANCIONES = [
     secciones: [
       ESTRIBILLO_ANTON(),
       { n: "Estrofa 1", lineas: [
-        { t: "[A]Duérmete [D]Niño chiqui[A]to [E]que la noche viene [A]ya;", b: 6 },
-        { t: "[A]cierra pronto [D]tus ojito[A]s [E]que el viento te arrulla[A]rá.", b: 6 }
+        { t: "[A]Duérmete [D]Niño chiqui[A]to", b: 6 },
+        { t: "[E]que la noche viene [A]ya;", b: 6 },
+        { t: "[A]cierra pronto [D]tus ojito[A]s", b: 6 },
+        { t: "[E]que el viento te arrulla[A]rá.", b: 6 }
       ] },
       ESTRIBILLO_ANTON(),
       { n: "Estrofa 2", lineas: [
-        { t: "[A]Duérmete [D]Niño chiqui[A]to [E]que tu Madre vela[A]rá;", b: 6 },
-        { t: "[A]cierra pronto [D]tus ojito[A]s [E]porque la entristece[A]rás.", b: 6 }
+        { t: "[A]Duérmete [D]Niño chiqui[A]to", b: 6 },
+        { t: "[E]que tu Madre vela[A]rá;", b: 6 },
+        { t: "[A]cierra pronto [D]tus ojito[A]s", b: 6 },
+        { t: "[E]porque la entristece[A]rás.", b: 6 }
       ] },
       ESTRIBILLO_ANTON()
     ]
