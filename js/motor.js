@@ -18,13 +18,19 @@ function transponer(ac, n) {
 }
 
 /* ---------- Lista ---------- */
+/* Imagen de la tarjeta de portada: la misma del favicon de la pagina. */
+function iconoSitio() {
+  const l = document.querySelector("link[rel~=icon]");
+  return l ? l.getAttribute("href").replace(/"/g, "&quot;") : "";
+}
+
 function mostrarLista() {
   cancion = null;
   $("atras").hidden = true; $("titulo").textContent = "Villancicos";
   controles.hidden = true; document.title = "Villancicos";
   document.body.classList.remove("en-cancion");
   vista.removeAttribute("data-cols");
-  vista.innerHTML = '<div class="portada"><h1>Villancicos</h1><p>Letra con acordes</p></div><ul class="lista" id="lista"></ul>' +
+  vista.innerHTML = '<div class="portada hero"><img class="hero-img" alt="" src="' + iconoSitio() + '"><div><h1>Villancicos</h1><p>Letra con acordes</p></div></div><ul class="lista" id="lista"></ul>' +
     '<a class="enlace" href="https://rcabezas1.github.io/novena-aguinaldos/">&#8592; Novena de Aguinaldos</a>';
   const ul = $("lista");
   /* Los inventados van al final de la lista. */
