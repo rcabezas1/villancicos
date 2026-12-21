@@ -32,7 +32,8 @@ function mostrarLista() {
     if (c.pendiente) li.innerHTML = '<span class="pend"><span></span><small></small></span>';
     else li.innerHTML = '<a><span></span><small>Ver letra &#9654;</small></a>';
     const el = li.firstChild;
-    el.querySelector("span").textContent = c.titulo;
+    el.querySelector("span").textContent = (c.icono ? c.icono + "  " : "") + c.titulo;
+    if (c.inventado) el.classList.add("inventado");
     if (c.pendiente) el.querySelector("small").textContent = "Próximamente";
     else if (c.enlace) { el.href = c.enlace; el.target = "_blank"; el.rel = "noopener"; el.querySelector("small").textContent = "Ver en LaCuerda \u2197"; }
     else el.href = "#/" + c.id;
