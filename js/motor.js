@@ -27,7 +27,8 @@ function mostrarLista() {
   vista.innerHTML = '<div class="portada"><h1>Villancicos</h1><p>Letra con acordes</p></div><ul class="lista" id="lista"></ul>' +
     '<a class="enlace" href="https://rcabezas1.github.io/novena-aguinaldos/">&#8592; Novena de Aguinaldos</a>';
   const ul = $("lista");
-  CANCIONES.forEach(c => {
+  /* Los inventados van al final de la lista. */
+  [...CANCIONES].sort((a, b) => !!a.inventado - !!b.inventado).forEach(c => {
     const li = document.createElement("li");
     if (c.pendiente) li.innerHTML = '<span class="pend"><span></span><small></small></span>';
     else li.innerHTML = '<a><span></span><small>Ver letra &#9654;</small></a>';
