@@ -17,7 +17,7 @@ const ESTRIBILLO_ANTON = () => ({ n: "Estribillo", lineas: [
 
 const CANCIONES = [
   {
-    id: "tutaina", titulo: "Tutaina", columnas: 3, tono: "D", bpm: 95, compas: 4,
+    id: "tutaina", icono: "🥁", titulo: "Tutaina", columnas: 3, tono: "D", bpm: 95, compas: 4,
     secciones: [
       { n: "Estrofa", lineas: [
         { t: "[D]Los pastores de Belén", b: 4 },
@@ -58,7 +58,7 @@ const CANCIONES = [
     ]
   },
   {
-    id: "los-peces-en-el-rio", titulo: "Los peces en el río", tono: "Am", bpm: 100, compas: 4,
+    id: "los-peces-en-el-rio", icono: "🐟", titulo: "Los peces en el río", tono: "Am", bpm: 100, compas: 4,
     secciones: [
       { n: "Estrofa", lineas: [
         { t: "[Am]La Virgen se está pei[E]nando", b: 4 },
@@ -84,10 +84,10 @@ const CANCIONES = [
     ]
   },
   {
-    id: "mi-burrito-sabanero", titulo: "Mi burrito sabanero", enlace: "https://acordes.lacuerda.net/villancicos/burrito_sabanero.shtml"
+    id: "mi-burrito-sabanero", icono: "🐴", titulo: "Mi burrito sabanero", enlace: "https://acordes.lacuerda.net/villancicos/burrito_sabanero.shtml"
   },
   {
-    id: "pollito-parrillero", titulo: "Pollito parrillero", tono: "G", bpm: 100, compas: 4,
+    id: "pollito-parrillero", icono: "🐥", inventado: true, titulo: "Pollito parrillero", tono: "G", bpm: 100, compas: 4,
     secciones: [
       { n: "Estrofa", lineas: [
         { t: "[G]Un pollito parrillero", b: 4 },
@@ -128,7 +128,7 @@ const CANCIONES = [
     ]
   },
   {
-    id: "villancico-del-programador", titulo: "Villancico del programador", tono: "G", bpm: 100, compas: 4,
+    id: "villancico-del-programador", icono: "💻", inventado: true, titulo: "Villancico del programador", tono: "G", bpm: 100, compas: 4,
     secciones: [
       { n: "Estrofa", lineas: [
         { t: "[G]Ya se acabó el último sprint", b: 4 },
@@ -169,7 +169,7 @@ const CANCIONES = [
     ]
   },
   {
-    id: "anton-tiruliru-liru", titulo: "Antón Tiruliru Liru", tono: "A", bpm: 90, compas: 4,
+    id: "anton-tiruliru-liru", icono: "👶", titulo: "Antón Tiruliru Liru", tono: "A", bpm: 90, compas: 4,
     secciones: [
       ESTRIBILLO_ANTON(),
       { n: "Estrofa 1", lineas: [
@@ -189,7 +189,7 @@ const CANCIONES = [
     ]
   },
   {
-    id: "noche-de-paz", titulo: "Noche de paz", tono: "A", bpm: 60, compas: 3,
+    id: "noche-de-paz", icono: "🌙", titulo: "Noche de paz", tono: "A", bpm: 60, compas: 3,
     secciones: [
       { n: "Estrofa", lineas: [
         { t: "[A]Noche de paz, noche de amor", b: 4 },
