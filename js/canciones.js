@@ -169,6 +169,47 @@ const CANCIONES = [
     ]
   },
   {
+    id: "adeste-fideles", icono: "⛪", titulo: "Adeste fideles", tono: "G", bpm: 80, compas: 4,
+    secciones: [
+      { n: "Estrofa", lineas: [
+        { t: "[G]Adeste, fi[D]deles, [G]laeti tri[D]umphan[G]tes,", b: 4 },
+        { t: "[G]Venite, venite in [D]Bethle[G]hem;", b: 4 },
+        { t: "[C]Natum vi[G]dete [D]Regem ange[G]lorum:", b: 4 }
+      ] },
+      { n: "Coro", lineas: [
+        { t: "[G]Venite adoremus, [D]venite adoremus,", b: 4 },
+        { t: "[G]Venite adoremus [D]Domi[G]num", b: 4 }
+      ] },
+      { n: "Estrofa", lineas: [
+        { t: "[G]Deum de [D]Deo, [G]lumen de [D]lumi[G]ne,", b: 4 },
+        { t: "[G]Gestant puel[D]lae vis[G]cera;", b: 4 },
+        { t: "[C]Deum ve[G]rum, [D]genitum non fac[G]tum:", b: 4 }
+      ] },
+      { n: "Coro", lineas: [
+        { t: "[G]Venite adoremus, [D]venite adoremus,", b: 4 },
+        { t: "[G]Venite adoremus [D]Domi[G]num", b: 4 }
+      ] },
+      { n: "Estrofa", lineas: [
+        { t: "[G]Cantet nunc [D]io [G]chorus ange[D]lo[G]rum,", b: 4 },
+        { t: "[G]Cantet nunc [D]aula cae[G]lestium:", b: 4 },
+        { t: "[C]Gloria in ex[G]celsis [D]De[G]o:", b: 4 }
+      ] },
+      { n: "Coro", lineas: [
+        { t: "[G]Venite adoremus, [D]venite adoremus,", b: 4 },
+        { t: "[G]Venite adoremus [D]Domi[G]num", b: 4 }
+      ] },
+      { n: "Estrofa", lineas: [
+        { t: "[G]Ergo qui [D]natus [G]die ho[D]dier[G]na,", b: 4 },
+        { t: "[G]Jesu, [D]tibi sit [G]gloria,", b: 4 },
+        { t: "[C]Patris ae[G]terni [D]Verbum ca[G]ro factum:", b: 4 }
+      ] },
+      { n: "Coro", lineas: [
+        { t: "[G]Venite adoremus, [D]venite adoremus,", b: 4 },
+        { t: "[G]Venite adoremus [D]Domi[G]num", b: 4 }
+      ] }
+    ]
+  },
+  {
     id: "anton-tiruliru-liru", icono: "👶", titulo: "Antón Tiruliru Liru", tono: "A", bpm: 90, compas: 4,
     secciones: [
       ESTRIBILLO_ANTON(),
