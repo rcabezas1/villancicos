@@ -16,6 +16,9 @@ main{max-width:60rem;margin:0 auto;padding:1rem}
 .lista a,.lista .pend{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1rem 1.2rem;border-radius:.9rem;background:#12453f;border:2px solid #1f6a60;color:var(--crema);text-decoration:none;font-size:1.3rem}
 .lista a:hover{border-color:var(--oro)}
 .lista .pend{opacity:.55}
+.lista a.inventado{background:#4b2a63;border-color:#9b59c9}
+.lista a.inventado:hover{border-color:var(--oro)}
+.lista a.inventado small{color:#e3c4ff}
 .lista small{color:var(--turq);font-size:.9rem}
 .enlace{display:inline-block;margin-top:1.2rem;color:var(--turq)}
 .sec{margin:1.2rem 0 1.8rem}
@@ -38,7 +41,8 @@ html.tv .barra{flex:none}
 html.tv main{flex:1;min-height:0;max-width:none;width:100%;margin:0;padding:1rem 3vw}
 html.tv .portada h1{font-size:4rem}
 html.tv .lista{max-width:60rem;margin:0 auto}
-html.tv body:not(.en-cancion) main{overflow-y:auto;padding-bottom:2rem}
+html.tv body:not(.en-cancion) main{overflow:hidden}
+html.tv .lista{max-width:none;grid-template-columns:1fr 1fr;gap:1rem 2rem}
 html.tv .lista a,html.tv .lista .pend{font-size:1.7rem;padding:1.1rem 1.6rem}
 html.tv .enlace{font-size:1.3rem}
 html.tv body.en-cancion main{font-size:var(--tvm,40px);column-count:2;column-gap:4vw;column-fill:auto;overflow:hidden;padding:.4em 2.5vw}
